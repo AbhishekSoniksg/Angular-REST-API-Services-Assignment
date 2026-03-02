@@ -1,32 +1,46 @@
 {
   "employees": [
     {
-      "id": "b358",
-      "firstName": "gautam",
-      "lastName": "kumar",
-      "email": "21051649@kiit.ac.in",
-      "department": "manager"
+      "id": "e101",
+      "firstName": "Abhishek",
+      "lastName": "Soni",
+      "email": "abhishek.soni@gmail.com",
+      "department": "Engineering"
     },
     {
-      "id": "7950",
-      "firstName": "saurav",
-      "lastName": "kumar",
-      "email": "gkrr8851@gmail.com",
-      "department": "Manager"
+      "id": "e102",
+      "firstName": "Priya",
+      "lastName": "Sharma",
+      "email": "priya.sharma@gmail.com",
+      "department": "Human Resources"
     },
     {
-      "id": "8f1f",
-      "firstName": "Gaurav",
-      "lastName": "kumar",
-      "email": "sdsy@gmail.com",
-      "department": "HR"
+      "id": "e103",
+      "firstName": "Rahul",
+      "lastName": "Verma",
+      "email": "rahul.verma@gmail.com",
+      "department": "Finance"
     },
     {
-      "id": "0776",
-      "firstName": "649_",
-      "lastName": "kumar",
-      "email": "21051549@kiit.ac.in",
-      "department": "HR"
+      "id": "e104",
+      "firstName": "Neha",
+      "lastName": "Gupta",
+      "email": "neha.gupta@gmail.com",
+      "department": "Marketing"
+    },
+    {
+      "id": "e105",
+      "firstName": "Arjun",
+      "lastName": "Mehta",
+      "email": "arjun.mehta@gmail.com",
+      "department": "Product Management"
+    },
+    {
+      "id": "e106",
+      "firstName": "Sneha",
+      "lastName": "Patel",
+      "email": "sneha.patel@gmail.com",
+      "department": "Sales"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
